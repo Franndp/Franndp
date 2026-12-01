@@ -61,15 +61,6 @@ Relational modeling      Designing the schema before writing the first query
 
 <br>
 
-## GitHub
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Franndp&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Franndp&layout=compact&theme=dark&hide_border=true" />
-</p>
-
-<br>
-
 ## Connect
 
 <p>
