@@ -29,7 +29,7 @@ Looking for my first formal role in development.
 **Languages & Data**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,sqlite,mysql" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,sqlite,mysql" />
 </p>
 
 **Automation & AI**
@@ -46,7 +46,7 @@ Looking for my first formal role in development.
 **Web & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,html,css,vercel,git,github" />
+  <img src="https://skillicons.dev/icons?i=nextjs,html,css,vercel,git,github" />
 </p>
 
 <br>
